@@ -1,4 +1,4 @@
-### Git help
+### Git in examples...
 
 git clone  
 git fetch  
