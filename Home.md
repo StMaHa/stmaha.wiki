@@ -5,7 +5,7 @@
 git clone  
 git fetch  
 git rebase  
-git commit --amend
+git commit --amend  
 git log  
 git log --graph --oneline --all  
 git branch -vv  
@@ -13,12 +13,12 @@ git rebase -i --root
 git tag backup [-f]  
   
 ### Rename branch
-git branch -m <oldname> <newname>
-git branch -m <newname>
+git branch -m \<oldname\> \<newname\>  
+git branch -m \<newname\>
 
 ### Delete branch
-git branch -d <name>
-git branch -D <name>
+git branch -d \<name\>  
+git branch -D \<name\>
 
 ### Add a new remote repro
 git remote add rpi https://github.com/raspberrypi/linux.git  
