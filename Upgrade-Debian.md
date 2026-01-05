@@ -1,10 +1,11 @@
-# Upgrade Bookworm to Trixie
-Bookworm must be actual
+# Debian must be actual
 ```
 apt update && apt dist-upgrade
 apt clean
 apt autoremove
 ```
+
+# Upgrade Bookworm to Trixie
 
 Upgrade to Trixie
 ```
