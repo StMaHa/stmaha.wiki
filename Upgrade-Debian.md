@@ -1,4 +1,4 @@
-# Debian must be actual
+# Debian must be up to date
 ```
 apt update && apt dist-upgrade
 apt clean
