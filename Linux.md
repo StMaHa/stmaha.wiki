@@ -22,7 +22,7 @@ virsh net-start host-bridge
 virsh net-autostart host-bridge
 ```
 
-# Configure network interface
+## Configure network interface
 Edit /etc/network/interfaces
 ```
 auto eth0
@@ -58,6 +58,22 @@ cat /etc/systemd/system.control/system.slice.d/50-CPUWeight.conf
 
 ## Restore virtual machines
 ```
+virsh define home-web.xml
+virsh define home-server.xml
+virsh start home-web.xml
+virsh start home-server.xml
+
+virsh define home-cloud.xml
+virsh define home-nas3.xml
+virsh start home-cloud.xml
+virsh start home-nas3.xml
+
+virsh list
+# or
+virsh list --all
+
+# shutdown virtual machine
+virsh shutdown home-web
 ```
 
 
