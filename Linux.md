@@ -38,6 +38,8 @@ iface br0 inet manual
 ```
 
 ## Set CPU quota and weight
+* machine.slice -> virtual machines
+* system.slice -> host system
 ```
 sudo systemctl set-property machine.slice CPUQuota=90%
 sudo systemctl set-property system.slice CPUWeight=1000
