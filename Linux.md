@@ -86,5 +86,7 @@ virsh list --all
 # shutdown virtual machine
 virsh shutdown home-web
 ```
+## Upgrade Debian
+### Upgrade bookworm to trixie
 
 
